@@ -10,7 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
     <style>
-         :root {
+        :root {
             --bg: #0f172a;
             --bg-alt: #131c31;
             --card: #1e293b;
@@ -20,31 +20,31 @@
             --accent-hover: #0ea5e9;
             --border: #334155;
         }
-        
+
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
-        
+
         html {
             scroll-behavior: smooth;
         }
-        
+
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
             background-color: var(--bg);
             color: var(--text);
             line-height: 1.6;
         }
-        
+
         .container {
             width: 90%;
             max-width: 1100px;
             margin: 0 auto;
         }
+
         /* NAVBAR */
-        
         .navbar {
             position: sticky;
             top: 0;
@@ -53,41 +53,41 @@
             backdrop-filter: blur(10px);
             border-bottom: 1px solid var(--border);
         }
-        
+
         .nav-content {
             display: flex;
             justify-content: space-between;
             align-items: center;
             height: 70px;
         }
-        
+
         .logo {
             font-size: 1.4rem;
             font-weight: 700;
             color: var(--text);
             text-decoration: none;
         }
-        
+
         .logo span {
             color: var(--accent);
         }
-        
+
         .nav-links {
             display: flex;
             gap: 28px;
         }
-        
+
         .nav-links a {
             color: var(--muted);
             text-decoration: none;
             font-weight: 500;
             transition: color 0.2s;
         }
-        
+
         .nav-links a:hover {
             color: var(--accent);
         }
-        
+
         .menu-toggle {
             display: none;
             background: none;
@@ -98,19 +98,19 @@
             border-radius: 8px;
             cursor: pointer;
         }
+
         /* HERO */
-        
         .hero {
             padding: 80px 0;
         }
-        
+
         .hero-grid {
             display: grid;
             grid-template-columns: 1.3fr 0.7fr;
             gap: 40px;
             align-items: center;
         }
-        
+
         .badge {
             display: inline-block;
             background: rgba(56, 189, 248, 0.12);
@@ -122,47 +122,47 @@
             font-weight: 600;
             margin-bottom: 16px;
         }
-        
+
         .hero h1 {
             font-size: 2.6rem;
             line-height: 1.2;
             margin-bottom: 12px;
         }
-        
+
         .highlight {
             color: var(--accent);
         }
-        
+
         .typing-line {
             font-size: 1.2rem;
             font-weight: 600;
             color: #e2e8f0;
             margin-bottom: 16px;
         }
-        
+
         .cursor {
             color: var(--accent);
             animation: blink 0.8s infinite;
         }
-        
+
         @keyframes blink {
             50% {
                 opacity: 0;
             }
         }
-        
+
         .hero-desc {
             color: var(--muted);
             margin-bottom: 28px;
             max-width: 580px;
         }
-        
+
         .hero-buttons {
             display: flex;
             gap: 14px;
             flex-wrap: wrap;
         }
-        
+
         .btn {
             display: inline-block;
             padding: 12px 24px;
@@ -174,39 +174,40 @@
             border: none;
             font-size: 0.95rem;
         }
-        
+
         .btn-primary {
             background: var(--accent);
             color: #0f172a;
         }
-        
+
         .btn-primary:hover {
             background: var(--accent-hover);
             transform: translateY(-2px);
         }
-        
+
         .btn-outline {
             border: 1px solid var(--border);
             color: var(--text);
             background: transparent;
         }
-        
+
         .btn-outline:hover {
             border-color: var(--accent);
             color: var(--accent);
         }
-        
+
         .hero-card {
             background: var(--card);
             border: 5px solid var(--border);
             border-radius: 18px;
             padding: 30px;
-            max-width: 340px text-align: center;
+            max-width: 340px;
+            text-align: center;
         }
-        
+
         .avatar-placeholder {
             width: 100%;
-            height: 80%;
+            height: 240px;
             background: linear-gradient(135deg, #1e293b, #0f172a);
             border: 2px dashed var(--border);
             border-radius: 12px;
@@ -218,66 +219,66 @@
             margin-bottom: 20px;
             overflow: hidden;
         }
-        
+
         .avatar-placeholder img {
             width: 100%;
             height: 100%;
             object-fit: cover;
         }
-        
+
         .quick-stats {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 12px;
         }
-        
+
         .quick-stats div {
             background: var(--bg);
             padding: 12px;
             border-radius: 10px;
         }
-        
+
         .quick-stats strong {
             display: block;
             font-size: 1.3rem;
             color: var(--accent);
         }
-        
+
         .quick-stats span {
             font-size: 0.8rem;
             color: var(--muted);
         }
+
         /* SECTIONS */
-        
         .section {
             padding: 75px 0;
         }
-        
+
         .section-alt {
             background: var(--bg-alt);
         }
-        
+
         .section-header {
             text-align: center;
             margin-bottom: 42px;
         }
-        
+
         .section-header h2 {
             font-size: 2rem;
             margin-bottom: 8px;
         }
-        
+
         .section-header p {
             color: var(--muted);
         }
+
         /* ABOUT */
-        
         .about-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 24px;
         }
-        
+
         .about-box,
         .skills-box {
             background: var(--card);
@@ -285,23 +286,23 @@
             padding: 28px;
             border-radius: 16px;
         }
-        
+
         .about-box h3,
         .skills-box h3 {
             margin-bottom: 12px;
             color: var(--accent);
         }
-        
+
         .about-box p {
             color: var(--muted);
         }
-        
+
         .skill-tags {
             display: flex;
             flex-wrap: wrap;
             gap: 10px;
         }
-        
+
         .tag {
             background: var(--bg);
             border: 1px solid var(--border);
@@ -310,8 +311,8 @@
             font-size: 0.9rem;
             font-weight: 500;
         }
+
         /* PROJECTS */
-        
         .filter-buttons {
             display: flex;
             justify-content: center;
@@ -319,7 +320,7 @@
             margin-bottom: 32px;
             flex-wrap: wrap;
         }
-        
+
         .filter-btn {
             background: var(--card);
             color: var(--muted);
@@ -330,158 +331,159 @@
             font-weight: 600;
             transition: 0.2s;
         }
-        
+
         .filter-btn.active,
         .filter-btn:hover {
             background: var(--accent);
             color: #0f172a;
             border-color: var(--accent);
         }
-        
+
         .projects-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            grid-template-columns: repeat(3, 1fr);
             gap: 24px;
+            align-items: stretch;
         }
-        
+
         .project-card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-    transition: transform 0.25s, border-color 0.25s;
-}
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            transition: transform 0.25s, border-color 0.25s;
+        }
 
-.project-card:hover {
-    transform: translateY(-6px);
-    border-color: var(--accent);
-}
+        .project-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--accent);
+        }
 
-.project-card.hide {
-    display: none;
-}
+        .project-card.hide {
+            display: none;
+        }
 
-.project-thumb {
-    width: 100%;
-    height: 180px;
-    background: linear-gradient(135deg, #0284c7, #1e293b);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: 600;
-    color: #e0f2fe;
-    overflow: hidden;
-    flex-shrink: 0;
-}
+        .project-thumb {
+            width: 100%;
+            height: 170px;
+            background: linear-gradient(135deg, #0284c7, #1e293b);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            color: #e0f2fe;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
 
-.project-thumb img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: top center;
-    display: block;
-}
+        .project-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+            display: block;
+        }
 
-.project-body {
-    padding: 22px;
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-}
+        .project-body {
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
 
-.project-cat {
-    font-size: 0.78rem;
-    color: var(--accent);
-    font-weight: 600;
-    text-transform: uppercase;
-}
+        .project-cat {
+            font-size: 0.78rem;
+            color: var(--accent);
+            font-weight: 600;
+            text-transform: uppercase;
+        }
 
-.project-body h3 {
-    margin: 6px 0 10px;
-    font-size: 1.2rem;
-}
+        .project-body h3 {
+            margin: 6px 0 10px;
+            font-size: 1.15rem;
+        }
 
-.project-body p {
-    color: var(--muted);
-    font-size: 0.92rem;
-    margin-bottom: 16px;
-}
+        .project-body p {
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-bottom: 16px;
+        }
 
-.project-tech {
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
-    margin-bottom: 18px;
-}
+        .project-tech {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 18px;
+        }
 
-.project-tech span {
-    font-size: 0.78rem;
-    background: var(--bg);
-    padding: 4px 10px;
-    border-radius: 6px;
-    color: #cbd5e1;
-}
+        .project-tech span {
+            font-size: 0.78rem;
+            background: var(--bg);
+            padding: 4px 10px;
+            border-radius: 6px;
+            color: #cbd5e1;
+        }
 
-.project-links {
-    display: flex;
-    gap: 16px;
-    margin-top: auto;
-}
+        .project-links {
+            display: flex;
+            gap: 16px;
+            margin-top: auto;
+        }
 
-.project-links a {
-    color: var(--accent);
-    text-decoration: none;
-    font-size: 0.9rem;
-    font-weight: 600;
-}
+        .project-links a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
 
-.project-links a:hover {
-    text-decoration: underline;
-}
+        .project-links a:hover {
+            text-decoration: underline;
+        }
+
         /* CONTACT */
-        
         .contact-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 36px;
             align-items: start;
         }
-        
+
         .contact-desc {
             color: var(--muted);
             margin: 12px 0 20px;
         }
-        
+
         .contact-info {
             list-style: none;
             color: #cbd5e1;
         }
-        
+
         .contact-info li {
             margin-bottom: 10px;
         }
-        
+
         .contact-form {
             background: var(--card);
             border: 1px solid var(--border);
             padding: 26px;
             border-radius: 16px;
         }
-        
+
         .form-group {
             margin-bottom: 16px;
         }
-        
+
         .form-group label {
             display: block;
             margin-bottom: 6px;
             font-size: 0.9rem;
             font-weight: 500;
         }
-        
+
         .form-group input,
         .form-group textarea {
             width: 100%;
@@ -492,24 +494,24 @@
             color: var(--text);
             font-family: inherit;
         }
-        
+
         .form-group input:focus,
         .form-group textarea:focus {
             outline: none;
             border-color: var(--accent);
         }
-        
+
         .full-width {
             width: 100%;
         }
-        
+
         .form-status {
             margin-top: 12px;
             font-size: 0.9rem;
             color: var(--accent);
         }
+
         /* FOOTER */
-        
         .footer {
             border-top: 1px solid var(--border);
             padding: 24px 0;
@@ -517,8 +519,14 @@
             color: var(--muted);
             font-size: 0.9rem;
         }
-        /* RESPONSIVE HP */
-        
+
+        /* RESPONSIVE TABLET & HP */
+        @media (max-width: 992px) {
+            .projects-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
         @media (max-width: 768px) {
             .menu-toggle {
                 display: block;
@@ -539,7 +547,8 @@
             }
             .hero-grid,
             .about-grid,
-            .contact-grid {
+            .contact-grid,
+            .projects-grid {
                 grid-template-columns: 1fr;
             }
             .hero h1 {
@@ -583,8 +592,7 @@
 
             <div class="hero-card">
                 <div class="avatar-placeholder">
-                    <!-- Ganti span ini dengan <img src="foto-kamu.jpg" alt="Foto Profil"> -->
-                    <span><img src="123.jpg" alt="Foto Profil"></span>
+                    <img src="123.jpg" alt="Foto Profil">
                 </div>
                 <div class="quick-stats">
                     <div>
@@ -645,64 +653,56 @@
             <div class="filter-buttons">
                 <button class="filter-btn active" data-filter="all">Semua</button>
                 <button class="filter-btn" data-filter="landing">Landing Page</button>
-                <button class="filter-btn" data-filter="webapp">Web App JS</button>
+                <button class="filter-btn" data-filter="webapp">Web App</button>
+            </div>
 
-
-                <div class="projects-grid">
-                    <!-- Proyek 1 -->
-                    <article class="project-card" data-category="webapp">
-                        <div class="project-thumb">
-                            <img src="projek1.png" alt="ServisKu - Pengingat Servis Motor">
+            <div class="projects-grid">
+                <!-- Proyek 1 -->
+                <article class="project-card" data-category="webapp">
+                    <div class="project-thumb">
+                        <img src="projek1.png" alt="ServisKu - Pengingat Servis Motor">
+                    </div>
+                    <div class="project-body">
+                        <span class="project-cat">Web App JS</span>
+                        <h3>ServisKu - Pengingat Servis Motor</h3>
+                        <p>Aplikasi web MVP untuk pencatatan odometer dan pengingat jadwal ganti oli otomatis berbasis HTML, CSS, dan JavaScript.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
                         </div>
-                        <div class="project-body">
-                            <span class="project-cat">Web App JS</span>
-                            <h3>ServisKu - Pengingat Servis Motor</h3>
-                            <p>Aplikasi web MVP untuk pencatatan odometer dan pengingat jadwal ganti oli otomatis berbasis HTML, CSS, dan JavaScript.</p>
-                            <div class="project-tech">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://aypdev.github.io/ServisKu/" target="_blank" rel="noopener noreferrer">Live Demo</a>
-                                <a href="https://github.com/aypdev/ServisKu" target="_blank" rel="noopener noreferrer">Source Code</a>
-                            </div>
+                        <div class="project-links">
+                            <a href="https://aypdev.github.io/ServisKu/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                            <a href="https://github.com/aypdev/ServisKu" target="_blank" rel="noopener noreferrer">Source Code</a>
                         </div>
-                </div>
+                    </div>
                 </article>
+
                 <!-- Proyek 2 -->
-                       <article class="project-card">
-                      <div class="project-thumb">
-                    <img src="projek2.jpg" alt="KasirPOS - Aplikasi Kasir Fullstack PHP dan MySQL">
-                      </div>
-                      <div class="project-body">
+                <article class="project-card" data-category="webapp">
+                    <div class="project-thumb">
+                        <img src="projek2.jpg" alt="KasirPOS - Aplikasi Kasir Fullstack PHP dan MySQL">
+                    </div>
+                    <div class="project-body">
                         <span class="project-cat">Full-Stack Web App</span>
                         <h3>KasirPOS — Aplikasi Kasir &amp; Stok</h3>
                         <p>
-                          Aplikasi kasir berbasis web dengan katalog menu bergambar, filter kategori,
-                          keranjang belanja, hitung kembalian otomatis, potong stok transaksional,
-                          laporan omzet harian, dan cetak struk.
+                            Aplikasi kasir berbasis web dengan katalog menu bergambar, filter kategori,
+                            keranjang belanja, hitung kembalian otomatis, potong stok transaksional,
+                            laporan omzet harian, dan cetak struk.
                         </p>
-                    <div class="project-tags">
-                      <span>PHP</span>
-                      <span>MySQL</span>
-                      <span>Bootstrap 5</span>
+                        <div class="project-tech">
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>Bootstrap 5</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="http://prtmayg.freepage.cc" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                            <a href="https://github.com/aypdev/kasir_pos_php" target="_blank" rel="noopener noreferrer">Source Code</a>
+                        </div>
                     </div>
-                    
-                  <div class="project-links">
-                    <a href="https://github.com/aypdev/kasir_pos_php" target="_blank" rel="noopener">
-                      Lihat Kode di GitHub
-                    </a>
-                    <a href="http://prtmayg.freepage.cc" target="_blank" rel="noopener">
-                      Live Demo
-                    </a>
-          </div>
-                      </a>
-                    </div>
-                  </div>
                 </article>
 
-                <!-- Proyek 3 -->
                 <!-- Proyek 3 -->
                 <article class="project-card" data-category="landing">
                     <div class="project-thumb">
@@ -718,7 +718,7 @@
                             <span>JavaScript</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://aypdev.github.io/undangan_pernikahan/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                            <a href="https://aypdev.github.io/undangan_pernikahan/" target="_blank" rel="noopener noreferrer">Live Demo</a>
                             <a href="https://github.com/aypdev/undangan_pernikahan" target="_blank" rel="noopener noreferrer">Source Code</a>
                         </div>
                     </div>
@@ -853,7 +853,6 @@
             const email = document.getElementById("email").value.trim();
             const message = document.getElementById("message").value.trim();
 
-            // Ganti nomor WA di bawah dengan nomor kamu (format 628...)
             const nomorWA = "6285199182035";
             const textWA = `Halo, saya ${name} (${email}). Saya tertarik dengan porto anda: ${message}`;
             const waUrl = `https://wa.me/${nomorWA}?text=${encodeURIComponent(textWA)}`;
